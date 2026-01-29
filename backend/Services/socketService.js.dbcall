@@ -1,0 +1,113 @@
+import {
+    acceptScoresAndUpdateStandings,
+    advanceDiveState,
+    getCurrentDiveDetails,
+    getRankedStandings,
+    resetCurrentScores,
+    scoringOptions
+} from './judgePortal.service.js';
+
+import { scores } from '../Services/mockDatabase.js';
+
+const JUDGES_CONNECTED = new Map();
+const TOTAL_JUDGES_EXPECTED = 3;
+
+async function updateLiveStandings(io) {
+    const standings = await getRankedStandings();
+    io.to('liveRoom').emit('live:standings_update', standings);
+}
+
+export function initializeSocketIO(io) {
+    io.on('connection', (socket) => {
+
+        // --- LIVE SCOREBOARD EVENTS ---
+        socket.on('live:join', async () => {
+            socket.join('liveRoom');
+            await updateLiveStandings(io);
+        });
+
+        // --- JUDGE DASHBOARD EVENTS ---
+        socket.on('judge:join', async (data) => {
+            JUDGES_CONNECTED.set(data.id, { ...data, socketId: socket.id });
+            socket.join('judgeRoom');
+
+            const details = await getCurrentDiveDetails();
+            io.to(socket.id).emit('dive:details', details);
+        });
+
+        socket.on('judge:submit_score', (data) => {
+            const judgeInfo = JUDGES_CONNECTED.get(data.judgeId);
+            const scoreEntry = {
+                judgeId: data.judgeId,
+                judgeName: judgeInfo.name,
+                seatNumber: judgeInfo.seatNumber,
+                score: data.score
+            };
+            scores.push(scoreEntry);
+
+            io.to('controlRoom').emit('score:received', scoreEntry);
+
+            if (scores.length === TOTAL_JUDGES_EXPECTED) {
+                io.to('controlRoom').emit('all:scores_received');
+            }
+        });
+
+
+        socket.on('control:join', async (data) => {
+            socket.join('controlRoom');
+            const details = await getCurrentDiveDetails();
+            io.to(socket.id).emit('dive:details_control', details);
+        });
+
+        socket.on('control:request_score', async () => {
+            const details = await getCurrentDiveDetails();
+            if (details.isEndOfCompetition) {
+                io.to('controlRoom').emit('control:message', 'Error: Competition has ended.');
+                return;
+            }
+
+            resetCurrentScores();
+            io.to('judgeRoom').emit('score:request', scoringOptions);
+            io.to('controlRoom').emit('control:message', 'Scores requested from judges.');
+        });
+
+        socket.on('control:accept_score', async () => {
+            if (scores.length < TOTAL_JUDGES_EXPECTED) {
+                io.to('controlRoom').emit('control:message', `Error: Waiting for all ${TOTAL_JUDGES_EXPECTED} judge scores.`);
+                return;
+            }
+
+            const details = await getCurrentDiveDetails();
+            const success = await acceptScoresAndUpdateStandings(scores, details);
+
+            if (success) {
+                io.to('controlRoom').emit('control:message', `Scores accepted and logged!`);
+                await updateLiveStandings(io);
+                resetCurrentScores();
+            } else {
+                io.to('controlRoom').emit('control:message', 'Error: Failed to log score.');
+            }
+        });
+
+        socket.on('control:next_diver', async () => {
+            advanceDiveState();
+
+            const details = await getCurrentDiveDetails();
+
+            if (details.isEndOfCompetition) {
+                io.to('controlRoom').emit('control:message', 'Competition has officially ended.');
+                io.to('judgeRoom').emit('dive:details', null);
+                io.to('controlRoom').emit('dive:details_control', null);
+            } else {
+                io.to('controlRoom').emit('control:message', `New Diver: ${details.participantName}`);
+                io.to('judgeRoom').emit('dive:details', details);
+                io.to('controlRoom').emit('dive:details_control', details);
+            }
+            resetCurrentScores();
+        });
+
+        socket.on('disconnect', () => {
+            // Future logic to remove judge from JUDGES_CONNECTED
+        });
+    });
+}

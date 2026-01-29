@@ -1,0 +1,113 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6] [cursor=pointer]:
+        - img "DiveEvent Logo"
+        - generic [ref=e7]:
+          - generic [ref=e8]: DiveEvent
+          - generic [ref=e9]: PRO
+      - button "English English" [ref=e12] [cursor=pointer]:
+        - img "English" [ref=e14]
+        - generic [ref=e15]: English
+        - img [ref=e16]
+    - navigation [ref=e18]:
+      - list [ref=e19]:
+        - listitem [ref=e20]:
+          - link "Competition information" [ref=e21] [cursor=pointer]:
+            - /url: /competition
+            - img [ref=e22]
+            - generic [ref=e25]: Competition information
+        - listitem [ref=e26]:
+          - link "Events" [ref=e27] [cursor=pointer]:
+            - /url: /events
+            - img [ref=e28]
+            - generic [ref=e35]: Events
+        - listitem [ref=e36]:
+          - link "Event Groups" [ref=e37] [cursor=pointer]:
+            - /url: /event-groups
+            - img [ref=e38]
+            - generic [ref=e42]: Event Groups
+        - listitem [ref=e43]:
+          - link "Participants" [ref=e44] [cursor=pointer]:
+            - /url: /participants
+            - img [ref=e45]
+            - generic [ref=e50]: Participants
+        - listitem [ref=e51]:
+          - link "Judges" [ref=e52] [cursor=pointer]:
+            - /url: /judges
+            - img [ref=e53]
+            - generic [ref=e59]: Judges
+        - listitem [ref=e60]:
+          - link "Teams" [ref=e61] [cursor=pointer]:
+            - /url: /teams
+            - img [ref=e62]
+            - generic [ref=e67]: Teams
+        - listitem [ref=e68]:
+          - link "Schedule" [ref=e69] [cursor=pointer]:
+            - /url: /schedule
+            - img [ref=e70]
+            - generic [ref=e75]: Schedule
+        - listitem [ref=e76]:
+          - link "Print" [ref=e77] [cursor=pointer]:
+            - /url: /print
+            - img [ref=e78]
+            - generic [ref=e82]: Print
+        - listitem [ref=e83]:
+          - link "Scoring" [ref=e84] [cursor=pointer]:
+            - /url: /scoring
+            - img [ref=e85]
+            - generic [ref=e90]: Scoring
+        - listitem [ref=e91]:
+          - link "Results input" [ref=e92] [cursor=pointer]:
+            - /url: /results-input
+            - img [ref=e93]
+            - generic [ref=e98]: Results input
+        - listitem [ref=e99]:
+          - link "Public display" [ref=e100] [cursor=pointer]:
+            - /url: /leaderboard-control
+            - img [ref=e101]
+            - generic [ref=e105]: Public display
+        - listitem [ref=e106]:
+          - link "Rulesets" [ref=e107] [cursor=pointer]:
+            - /url: /rulesets
+            - img [ref=e108]
+            - generic [ref=e112]: Rulesets
+    - link "Back" [ref=e114] [cursor=pointer]:
+      - /url: /
+      - img [ref=e115]
+      - generic [ref=e118]: Back
+  - generic [ref=e119]:
+    - generic [ref=e120]: Competitions data loaded successfully
+    - main [ref=e121]:
+      - generic [ref=e123]:
+        - heading "Print" [level=1] [ref=e124]
+        - generic [ref=e125]:
+          - heading "Print Options" [level=2] [ref=e126]
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - generic [ref=e130]: Print to
+                - combobox [ref=e131]:
+                  - option "Display file" [selected]
+                  - option "Print"
+              - generic [ref=e132]:
+                - generic [ref=e133]: Language
+                - combobox [ref=e134]:
+                  - option "Suomi"
+                  - option "English" [selected]
+              - generic [ref=e135]:
+                - generic [ref=e136]: What to print
+                - combobox [ref=e137]:
+                  - option "Schedule" [selected]
+                  - option "Judge list"
+                  - option "Dive list"
+              - generic [ref=e138]:
+                - generic [ref=e139]: Print from
+                - combobox [ref=e140]:
+                  - option "Entire competition" [selected]
+                  - option "Selected competition day"
+            - button "Print" [ref=e142] [cursor=pointer]
+```

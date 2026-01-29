@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Judge Portal</title>
+</head>
+
+<body>
+    <h1 id="welcome-message">Welcome</h1>
+    <p id="seat-number-display">Your Seat Number:</p>
+
+    <form action="/judge-portal/dashboard" method="post" id="ready-form">
+        <input type="hidden" name="judge_id" id="judge_id_input">
+        <input type="hidden" name="name" id="name_input">
+        <input type="hidden" name="seat" id="seat_input">
+
+        <button type="submit">I am ready</button>
+    </form>
+
+    <script type="module" src="/js/judgeAuth.js"></script>
+</body>
+
+</html>

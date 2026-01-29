@@ -1,0 +1,57 @@
+stages:
+  - build
+  - test
+  - sonar
+
+workflow:
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "development"'
+
+build-job:
+  stage: build
+  image: node:lts-alpine
+  tags:
+    - Lmde-dockr
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - node_modules/
+    policy: pull-push
+
+  script:
+    - echo "Installing dependencies..."
+    - npm ci
+
+  artifacts:
+    paths:
+      - node_modules/
+    expire_in: 1 hour
+
+test-job:
+  stage: test
+  image: node:lts-alpine
+  tags:
+    - Lmde-dockr
+  script:
+    - echo "Test run"
+
+  artifacts:
+    paths:
+      - node_modules/
+    expire_in: 1 hour
+
+sonar-scan:
+  stage: sonar
+  image:
+    name: sonarsource/sonar-scanner-cli:latest
+    entrypoint: [""]
+  tags:
+    - Lmde-dockr
+  dependencies:
+    - build-job
+  script:
+    - echo "Sonar scanner running..."
+    - sonar-scanner -Dproject.settings=sonar-scanner.properties
+  allow_failure: false

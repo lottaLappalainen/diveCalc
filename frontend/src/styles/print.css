@@ -1,0 +1,58 @@
+.print-card {
+    background-color: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+    margin-top: 16px;
+}
+
+
+/* The main form wrapper */
+
+.print-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/* Grid for top controls */
+
+.print-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px 24px;
+}
+
+
+/* Section for dive list / advanced filters */
+
+.print-section {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.print-section-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+
+/* Align checkbox neatly */
+
+.print-checkbox-group {
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+/* Actions row */
+
+.print-actions {
+    margin-top: 16px;
+    display: flex;
+    justify-content: flex-end;
+}

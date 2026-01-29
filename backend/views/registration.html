@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diving Competition Registration System</title>
+</head>
+
+<body>
+    <h1>Competitor Registration</h1>
+
+    <p>Fill out the details and select the competition and event.</p>
+    <form id="singleRegistrationForm" action="/api/register" method="POST">
+        <fieldset>
+            <legend>Competitor & Dive Details</legend>
+
+            <div>
+                <label for="name">Participant's Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div>
+                <label for="teamName">Team Name:</label>
+                <input type="text" id="teamName" name="teamName" required>
+            </div>
+
+            <div>
+                <label for="competitionId">Competition:</label>
+                <select id="competitionId" name="competitionId" required>
+                    <option value="">-- Select Competition --</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="eventId">Event:</label>
+                <select id="eventId" name="eventId" required disabled>
+                    <option value="">-- Select Event --</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="diveCode">Dive Code (e.g., 107B):</label>
+                <input type="text" id="diveCode" name="diveCode" required>
+            </div>
+
+            <button type="submit">Register Diver</button>
+            <p id="registrationMessage"></p>
+        </fieldset>
+    </form>
+
+    <script type="module" src="/js/registration.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1463 @@
+{
+  "name": "FinnCup",
+  "categories": [
+    {
+      "category_label_fin": "Taso 1 (alle 9v), 1m",
+      "category_label_en": "Level 1 (under 9), 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.8,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 8
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 42
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1 (alle 9v), 3m",
+      "category_label_en": "Level 1 (under 9), 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.9,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 8
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 45
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1 (alle 11v), 1m",
+      "category_label_en": "Level 1 (under 11), 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.8,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 9,
+        "max": 10
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 44
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1 (alle 11v), 3m",
+      "category_label_en": "Level 1 (under 11), 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.9,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 9,
+        "max": 10
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 45
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1 (alle 13v), 1m",
+      "category_label_en": "Level 1 (under 13), 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.8,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 11,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 47
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1 (alle 13v), 3m",
+      "category_label_en": "Level 1 (under 13), 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.9,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 11,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "max": 48
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1, yleinen, 1m",
+      "category_label_en": "Level 1, Open, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.8,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 47
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 1, yleinen, 3m",
+      "category_label_en": "Level 1, Open, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 3,
+      "groups_required": 0,
+      "max_dd": 3.9,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {},
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 48
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 11v), 1m",
+      "category_label_en": "Level 2 (under 11), 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 10
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 72
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 11v), 3m",
+      "category_label_en": "Level 2 (under 11), 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.6,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 10
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 76
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 11v), kerrokset",
+      "category_label_en": "Level 2 (under 11), platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        3,
+        5
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 10
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 76
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 13v), 1m",
+      "category_label_en": "Level 2 (under 13), 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 11,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 74
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 yleinen, 1m",
+      "category_label_en": "Level 2 open, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {},
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 74
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 13v), 3m",
+      "category_label_en": "Level 2 (under 13), 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.6,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 11,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 78
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 yleinen, 3m",
+      "category_label_en": "Level 2 open, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.6,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {},
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 78
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 (alle 13v), kerrokset",
+      "category_label_en": "Level 2 (under 13), platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        3,
+        5
+      ],
+      "allowed_age": {
+        "min": 11,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 78
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 2 yleinen, kerrokset",
+      "category_label_en": "Level 2 open, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 4,
+      "groups_required": 2,
+      "max_dd": 5.3,
+      "allowed_heights": [
+        3,
+        5
+      ],
+      "allowed_age": {},
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "and"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 78
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 3, 1m",
+      "category_label_en": "Level 3, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 5,
+      "groups_required": 3,
+      "restricted": {
+        "dives": 3,
+        "difficulty_limit_sum": 5.4
+      },
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 13
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 111
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 3, 3m",
+      "category_label_en": "Level 3, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 5,
+      "groups_required": 3,
+      "restricted": {
+        "dives": 3,
+        "difficulty_limit_sum": 5.7
+      },
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 13
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 116
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 3, kerrokset",
+      "category_label_en": "Level 3, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 4,
+      "groups_required": 2,
+      "allowed_heights": [
+        3,
+        5
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 13
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c",
+            "200a",
+            "200b",
+            "200c"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        },
+        {
+          "divecodes": [
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 92
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 4, 1m",
+      "category_label_en": "Level 4, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 6,
+      "groups_required": 3,
+      "restricted": {
+        "dives": 3,
+        "difficulty_limit_sum": 5.4
+      },
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 13
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 141
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 4, 3m",
+      "category_label_en": "Level 4, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 6,
+      "groups_required": 3,
+      "restricted": {
+        "dives": 3,
+        "difficulty_limit_sum": 5.7
+      },
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 12
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 147
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 4, kerrokset",
+      "category_label_en": "Level 4, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 5,
+      "groups_required": 3,
+      "restricted": {
+        "dives": 3,
+        "difficulty_limit_sum": 5.4
+      },
+      "allowed_heights": [
+        5,
+        7.5
+      ],
+      "allowed_age": {
+        "min": 0,
+        "max": 12
+      },
+      "allowed_special_dives": [
+        {
+          "divecodes": [
+            "100a",
+            "100b",
+            "100c",
+            "200a",
+            "200b",
+            "200c",
+            "010",
+            "020"
+          ],
+          "rules": {
+            "mode": "one"
+          }
+        }
+      ],
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 121
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 5, 1m",
+      "category_label_en": "Level 5, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 7,
+      "groups_required": 4,
+      "restricted": {
+        "dives": 4,
+        "difficulty_limit_sum": 7.2
+      },
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 170
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 5, 3m",
+      "category_label_en": "Level 5, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 7,
+      "groups_required": 4,
+      "restricted": {
+        "dives": 4,
+        "difficulty_limit_sum": 7.6
+      },
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 177
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 5, kerrokset",
+      "category_label_en": "Level 5, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 6,
+      "groups_required": 4,
+      "restricted": {
+        "dives": 4,
+        "difficulty_limit_sum": 7.6
+      },
+      "allowed_heights": [
+        5,
+        7.5,
+        10
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 150
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 6, 1m",
+      "category_label_en": "Level 6, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 8,
+      "groups_required": 5,
+      "restricted": {
+        "dives": 5,
+        "difficulty_limit_sum": 9
+      },
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 201
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 6, 3m",
+      "category_label_en": "Level 6, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 8,
+      "groups_required": 5,
+      "restricted": {
+        "dives": 5,
+        "difficulty_limit_sum": 9.5
+      },
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 209
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 6, kerrokset",
+      "category_label_en": "Level 6, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 7,
+      "groups_required": 4,
+      "restricted": {
+        "dives": 4,
+        "difficulty_limit_sum": 7.6
+      },
+      "allowed_heights": [
+        5,
+        7.5,
+        10
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 184
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 7, 1m",
+      "category_label_en": "Level 7, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 9,
+      "groups_required": 5,
+      "restricted": {
+        "dives": 5,
+        "difficulty_limit_sum": 9
+      },
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 237
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 7, 3m",
+      "category_label_en": "Level 7, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 9,
+      "groups_required": 5,
+      "restricted": {
+        "dives": 5,
+        "difficulty_limit_sum": 9.5
+      },
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 246
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Taso 7, kerrokset",
+      "category_label_en": "Level 7, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 8,
+      "groups_required": 5,
+      "restricted": {
+        "dives": 4,
+        "difficulty_limit_sum": 7.6
+      },
+      "allowed_heights": [
+        5,
+        7.5,
+        10
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "point_thresholds": {
+        "all": 220
+      },
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Huipputaso, 1m",
+      "category_label_en": "Elite level, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 6,
+      "groups_required": 5,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Huipputaso, 3m",
+      "category_label_en": "Elite level, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 6,
+      "groups_required": 5,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Huipputaso, kerrokset",
+      "category_label_en": "Elite level, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 6,
+      "groups_required": 5,
+      "allowed_heights": [
+        5,
+        7.5,
+        10
+      ],
+      "allowed_age": {
+        "min": 0
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 7,
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Harrastetaso 25+, 1m",
+      "category_label_en": "Recreational level 25+, 1m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 5,
+      "groups_required": 3,
+      "allowed_heights": [
+        1
+      ],
+      "allowed_age": {
+        "min": 25
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 3,
+      "allow_bonus": "true",
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Harrastetaso 25+, 3m",
+      "category_label_en": "Recreational level 25+, 3m",
+      "event_type": "individual",
+      "board": "springboard",
+      "dives": 5,
+      "groups_required": 3,
+      "allowed_heights": [
+        3
+      ],
+      "allowed_age": {
+        "min": 25
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 3,
+      "allow_bonus": "true",
+      "duplicate_dives": "False"
+    },
+    {
+      "category_label_fin": "Harrastetaso 25+, kerrokset",
+      "category_label_en": "Recreational level 25+, platforms",
+      "event_type": "individual",
+      "board": "platform",
+      "dives": 4,
+      "groups_required": 2,
+      "allowed_heights": [
+        5,
+        7.5,
+        10
+      ],
+      "allowed_age": {
+        "min": 25
+      },
+      "min_judges": 3,
+      "sum_three_judges": true,
+      "max_judges": 3,
+      "allow_bonus": "true",
+      "duplicate_dives": "False"
+    }
+  ],
+  "dd_overrides": {
+    "100A": 1,
+    "200A": 1,
+    "010": 1,
+    "100C": 1.1,
+    "200C": 1.1,
+    "020": 1.1,
+    "100B": 1.2,
+    "200B": 1.2,
+    "101A": 1.2,
+    "201A": 1.2
+  }
+}

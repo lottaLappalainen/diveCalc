@@ -1,0 +1,22 @@
+{
+  "name": "new",
+  "categories": [
+    {
+      "category_label_fin": "bla",
+      "category_label_en": "bla",
+      "board": "springboard",
+      "event_type": "individual",
+      "dives": 5,
+      "groups_required": 3,
+      "min_judges": 1,
+      "max_judges": 5,
+      "allowed_age": {
+        "min": 5,
+        "max": 50
+      },
+      "allow_bonus": true,
+      "duplicate_dives": "False"
+    }
+  ],
+  "dd_overrides": {}
+}

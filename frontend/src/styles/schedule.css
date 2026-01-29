@@ -1,0 +1,129 @@
+/* Schedule card (inside page) */
+
+.schedule-card {
+    background-color: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+    margin-top: 16px;
+}
+
+
+/* “Timetable” label */
+
+.schedule-header-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.schedule-title {
+    color: var(--Slate, #334155);
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+
+/* Toolbar: add button, search, remove selected */
+
+.schedule-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.schedule-toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* “Remove selected” link-style button */
+
+.schedule-remove-selected {
+    background: none;
+    border: none;
+    color: #0066ff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    padding: 0;
+}
+
+.schedule-remove-selected:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* Table styling */
+
+.schedule-table-wrapper {
+    margin-top: 8px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.schedule-row {
+    cursor: pointer;
+}
+
+.schedule-row:hover {
+    background-color: #eff6ff;
+}
+
+.schedule-table thead {
+    background-color: #f8fafc;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.schedule-table th {
+    font-weight: 600;
+    color: #64748b;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+.schedule-actions-cell {
+    white-space: nowrap;
+    display: flex;
+    gap: 4px;
+}
+
+
+/* Footer: “Showing X of Y entries” + pagination */
+
+.schedule-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background-color: #ffffff;
+}

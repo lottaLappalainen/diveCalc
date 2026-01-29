@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Competition Control Panel</title>
+</head>
+
+<body>
+    <div>
+        <h1>Competition Control Panel</h1>
+
+        <div>
+            <h2>Actions</h2>
+            <div>
+                <button id="request-score-btn">Request Score</button>
+                <button id="accept-score-btn" disabled>Accept Score</button>
+                <button id="next-diver-btn">Next Diver</button>
+            </div>
+        </div>
+
+        <div>
+            <h2>Current Dive Details</h2>
+            <div id="dive-details-control">
+                <p>Current dive status will appear here after clicking 'Next Diver'.</p>
+            </div>
+        </div>
+
+        <div>
+            <h2>Judge Scores Received</h2>
+            <p id="message">System Status: Connecting...</p>
+            <div id="scores-display">
+                <p>No scores submitted yet for the current dive.</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/js/control.js"></script>
+</body>
+
+</html>

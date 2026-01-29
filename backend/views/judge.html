@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Judge Portal</title>
+</head>
+
+<body>
+    <h1>Judge Entry</h1>
+    <form action="/judge-portal/login" method="post">
+        <label for="seat">Select Seat Number (1-7):</label>
+        <select id="seat" name="seat" required>
+            <option value="" disabled selected>-- Select Seat --</option>
+            <!-- Options populated by judgeAuth.js -->
+        </select>
+        <button type="submit">Log In</button>
+    </form>
+
+    <p style="margin-top: 20px; color: grey;">
+        Note: Seats 1, 2, and 3 are currently assigned to judges.
+    </p>
+
+    <script type="module" src="/js/judgeAuth.js"></script>
+</body>
+
+</html>

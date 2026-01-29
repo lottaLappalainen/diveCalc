@@ -1,0 +1,192 @@
+import db from "../config/databaseConnect.js";
+
+
+const EVENT_ID = 1;
+const TOTAL_ROUNDS = 1;
+const PARTICIPANT_ORDER = [ 1, 2, 3 ];
+
+// State to track the progress of the competition
+const currentDiveState = {
+    participantIndex: 0,
+    diveNumber: 1
+};
+
+export const scores = [];
+
+//eventid
+export async function getJudgeDataBySeat(seatNumber, eventid) {
+
+    const sqlQuery = `SELECT j.judge_id, j.judge_first_name, j.judge_last_name, ej.seat_number FROM judges j JOIN event_judges ej ON j.judge_id = ej.judge_id WHERE ej.seat_number = $1 AND ej.event_id = $2;`
+
+    let q = null;
+
+    if (eventid) {
+        q = await db.query(sqlQuery, [ seatNumber, eventid ]);
+    }
+
+    q = await db.query(sqlQuery, [ seatNumber, EVENT_ID ]);
+
+    const judgeEntry = q.rows[ 0 ];
+
+    if (!judgeEntry) return null;
+
+    return {
+        id: judgeEntry.judge_id,
+        name: `${judgeEntry.judge_first_name || ''} ${judgeEntry.judge_last_name || ''}`.trim(),
+        seatNumber: judgeEntry.seat_number
+    };
+}
+
+export async function getCurrentDiveDetails() {
+    const partId = PARTICIPANT_ORDER[ currentDiveState.participantIndex ];
+
+    if (!partId || currentDiveState.diveNumber > TOTAL_ROUNDS) {
+        return { isEndOfCompetition: true };
+    }
+
+    const qDiveDetails = await db.query(
+        // SQL: Fetch all required details for the current diver's current dive number.
+        `SELECT 
+            p.part_first_name, p.part_last_name, 
+            t.team_name, 
+            d.dive_code, d.dive_difficulty, d.dive_height
+         FROM participants p
+         JOIN teams t ON p.part_team_id = t.team_id
+         JOIN dives d ON p.part_id = d.participant_id
+         WHERE p.part_id = $1 AND d.event_id = $2 AND d.dive_number = $3`,
+        [ partId, EVENT_ID, currentDiveState.diveNumber ]
+    );
+    const details = qDiveDetails.rows[ 0 ];
+
+    if (!details) {
+        // Participant has no more dives defined for this event/number
+        return { isEndOfCompetition: true };
+    }
+
+    // 2. Get total participant count
+    const qTotalParts = await db.query(
+        // SQL: Count the number of unique participants in the current event.
+        `SELECT COUNT(DISTINCT participant_id) AS total_participants FROM dives WHERE event_id = $1`,
+        [ EVENT_ID ]
+    );
+    const totalParticipants = qTotalParts.rows[ 0 ]?.total_participants || PARTICIPANT_ORDER.length;
+
+    return {
+        participantName: `${details.part_first_name} ${details.part_last_name}`,
+        teamName: details.team_name,
+        diveCode: details.dive_code,
+        platformHeight: details.dive_height,
+        degreeOfDifficulty: details.dive_difficulty,
+        participantCount: `${currentDiveState.participantIndex + 1}/${totalParticipants}`,
+        round: `${currentDiveState.diveNumber}/${TOTAL_ROUNDS}`,
+        isEndOfCompetition: false,
+    };
+}
+
+export async function acceptScoresAndUpdateStandings(submittedScores, diveDetails) {
+
+    const partId = PARTICIPANT_ORDER[ currentDiveState.participantIndex ];
+
+    if (diveDetails.isEndOfCompetition || !diveDetails.degreeOfDifficulty || !partId) {
+        return false;
+    }
+
+    // 1. Calculate Score (Standard Diving Rule: sum of all scores * DD)
+    const rawScoreSum = submittedScores.reduce((sum, s) => sum + s.score, 0);
+    const diveScore = rawScoreSum * diveDetails.degreeOfDifficulty;
+
+    // 2. Retrieve existing results (to get running total)
+    const qCurrentResult = await db.query(
+        // SQL: Get existing per-round data to calculate running total.
+        `SELECT res_per_round FROM results WHERE res_event_id = $1 AND res_diver_id = $2`,
+        [ EVENT_ID, partId ]
+    );
+
+    const existingPerRound = qCurrentResult.rows[ 0 ]?.res_per_round || {};
+    const runningTotal = (existingPerRound.runningTotal || 0) + diveScore;
+
+    // Structure the data to save in res_per_round JSONB column
+    const roundKey = `dive_${currentDiveState.diveNumber}`;
+
+    existingPerRound[ roundKey ] = {
+        code: diveDetails.diveCode,
+        dd: diveDetails.degreeOfDifficulty,
+        score: diveScore,
+        rawScores: submittedScores.map(s => ({ seat: s.seatNumber, score: s.score }))
+    };
+
+    existingPerRound.runningTotal = runningTotal;
+
+    // 3. UPSERT into the results table
+    // res_scores will store the latest raw judge scores for the current dive
+    const qInsert = await db.query(
+        // SQL: Insert new result or Update existing result (UPSERT using ON CONFLICT).
+        `INSERT INTO results (res_event_id, res_diver_id, res_scores, res_per_round)
+         VALUES ($1, $2, $3::jsonb, $4::jsonb)
+         ON CONFLICT (res_diver_id, res_event_id) DO UPDATE SET
+            res_scores = $3::jsonb,
+            res_per_round = $4::jsonb,
+            res_updated_at = NOW()`,
+        [ EVENT_ID, partId, JSON.stringify(submittedScores), JSON.stringify(existingPerRound) ]
+    );
+
+    return qInsert.rows.length > 0 //|| true; // Return true on mock success
+}
+
+export function advanceDiveState() {
+    let nextIndex = currentDiveState.participantIndex + 1;
+    let nextDiveNumber = currentDiveState.diveNumber;
+
+    if (nextIndex >= PARTICIPANT_ORDER.length) {
+        nextIndex = 0;
+        nextDiveNumber++;
+    }
+
+    if (nextDiveNumber > TOTAL_ROUNDS) {
+        currentDiveState.participantIndex = -1; // Flag end of competition
+        currentDiveState.diveNumber = TOTAL_ROUNDS + 1;
+    } else {
+        currentDiveState.participantIndex = nextIndex;
+        currentDiveState.diveNumber = nextDiveNumber;
+    }
+}
+
+
+export async function getRankedStandings() {
+    // Select participants, team, and the running total score from the results table.
+    const qStandings = await db.query(
+        // SQL: Join participants, teams, and results. Extract runningTotal from JSONB for sorting.
+        `SELECT 
+            p.part_id, 
+            p.part_first_name, 
+            p.part_last_name, 
+            t.team_name,
+            (r.res_per_round ->> 'runningTotal')::float AS total_score
+         FROM participants p
+         JOIN teams t ON p.part_team_id = t.team_id
+         JOIN results r ON p.part_id = r.res_diver_id
+         WHERE r.res_event_id = $1
+         ORDER BY (r.res_per_round ->> 'runningTotal')::float DESC`,
+        [ EVENT_ID ]
+    );
+
+    const standings = qStandings.rows.map(data => ({
+        id: data.part_id,
+        name: `${data.part_first_name} ${data.part_last_name}`,
+        team: data.team_name,
+        totalScore: data.total_score || 0,
+    }));
+
+    // Assign rank based on sorted index
+    standings.forEach((diver, index) => {
+        diver.rank = index + 1;
+    });
+
+    return standings;
+}
+
+
+export function resetCurrentScores() {
+    scores.length = 0; // Clear the array
+}
+export const scoringOptions = [ 0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0 ];

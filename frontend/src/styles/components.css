@@ -1,0 +1,607 @@
+/* Component-specific styles */
+
+/* Navbar Component */
+.navbar {
+  background: #2c5aa0;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Navigation Menu */
+.nav-menu-container {
+  border-bottom: 2px solid #000;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  overflow: hidden;
+  max-width: 100%;
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.nav-menu-link {
+  flex: 0 0 auto;
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  color: #333333;
+  background-color: transparent;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-menu-link:last-child {
+  border-right: none;
+}
+
+.nav-menu-link:hover {
+  background-color: #f0f0f0;
+}
+
+.nav-menu-link.active {
+  background-color: #0066ff;
+  color: #ffffff;
+  font-weight: 500;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+/*
+CSS styles for components
+*/
+
+/* Main header style (H1) */
+.header,
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+/* Form section heading (H2-like) */
+.form-section-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 12px;
+  display: flex;
+}
+
+/* ✔ Unified Checkbox — PRETTIER */
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #92a1ba;
+  border-radius: 6px;
+  appearance: none;
+  background-color: #fff;
+  cursor: pointer;
+  margin-right: 10px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.checkbox:checked {
+  background-color: #0195ff;
+  border-color: #0195ff;
+}
+
+.checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+/* Label */
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1rem;
+  gap: 10px;
+  color: #555;
+}
+
+/* Section layout */
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.diver-page-sections {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.diver-info-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.dive-form-container {
+  flex: 2;
+  min-width: 400px;
+}
+
+/* Container style */
+.container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+/* --------------------------------------------- */
+/* ✔ BUTTON SYSTEM — UNIFIED, SMALL, CONSISTENT */
+/* --------------------------------------------- */
+
+.btn-primary,
+.btn-add,
+.btn-check,
+.btn-secondary,
+.btn-remove,
+.btn-back,
+.btn-tertiary,
+.btn-confirm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0 24px;
+  height: 36px;
+  min-width: 120px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+/* -------------------------------------------------- */
+/* PRIMARY BASE — reused by primary/add/check/confirm */
+/* -------------------------------------------------- */
+
+.btn-primary,
+.btn-add,
+.btn-check,
+.btn-confirm {
+  background-color: #0195ff;
+  color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-add:hover,
+.btn-check:hover,
+.btn-confirm:hover {
+  background-color: #0066ff;
+}
+
+.btn-primary:active,
+.btn-add:active,
+.btn-check:active,
+.btn-confirm:active {
+  background-color: #0066cc;
+}
+
+.btn-primary:disabled,
+.btn-add:disabled,
+.btn-check:disabled,
+.btn-confirm:disabled {
+  background-color: #92a1ba;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+
+/* ---- Confirm Button ---- */
+.btn-confirm::before {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+/* ---- Add Button ---- */
+.btn-add::before {
+  content: "+";
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+/* ---- Check Button ---- */
+.btn-check::before {
+  content: "✓";
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-right: 2px;
+}
+
+/* --------------------------------------------- */
+/* SECONDARY BASE — reused by secondary/remove/back */
+/* --------------------------------------------- */
+.btn-remove {
+  background: #e53e3e;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0 24px;
+  height: 36px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-remove:hover {
+  background: #c53030;
+}
+
+.btn-secondary,
+.btn-back {
+  background: none;
+  color: #0066ff;
+}
+
+.btn-secondary:hover,
+.btn-back:hover {
+  text-decoration: underline;
+  background: none;
+}
+
+.btn-secondary:active,
+.btn-back:active {
+  background: none;
+  opacity: 0.7;
+}
+
+.btn-secondary:disabled,
+.btn-remove:disabled,
+.btn-back:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---- Remove Button ---- */
+.btn-remove::before {
+  /* content: "🗑"; */
+  font-size: 1rem;
+}
+
+/* ---- Back Button ---- */
+.btn-back::before {
+  content: "←";
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* --------------------------------------------- */
+/* TERTIARY BUTTON — unchanged                   */
+/* --------------------------------------------- */
+
+.btn-tertiary {
+  background: none;
+  border: 2px solid #92a1ba;
+  color: #92a1ba;
+}
+
+.btn-tertiary:hover {
+  background: #f6f6f6;
+}
+
+.btn-tertiary:active {
+  background: #e8e8e8;
+}
+
+.btn-tertiary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Override Button */
+.btn-override {
+  background-color: #ffd700;
+  color: #333333;
+  border-radius: 20px;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-override:hover {
+  background-color: #ffc300;
+}
+
+/* --------------------------------------------- */
+/* Pagination */
+.pagination-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #ffffff;
+}
+
+.pagination-info {
+  font-size: 0.95rem;
+  color: #666666;
+}
+
+.pagination-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.page-btn {
+  border: 1px solid #92a1ba;
+  background: transparent;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  min-width: 36px;
+  text-align: center;
+  font-weight: 500;
+  color: #333333;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.page-btn:hover {
+  border-color: #0066ff;
+}
+
+.page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.page-btn.active {
+  background: #0066ff;
+  color: #ffffff;
+  border-color: #0066ff;
+  box-shadow: 0 2px 6px rgba(0, 102, 255, 0.15);
+}
+
+.prev-btn,
+.next-btn {
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .pagination-controls {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .page-btn {
+    padding: 6px 8px;
+    min-width: 30px;
+  }
+}
+
+/* List styling */
+.list-item {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0.5rem 0;
+  color: #6b6b6b;
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+/* Links styling */
+a {
+  color: #6b6b6b;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #000000;
+}
+
+/* Search input */
+.search-input-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.search-input-container .search-icon {
+  position: absolute;
+  left: 0.75rem;
+  color: #0195ff;
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+.search-input-container input[type="text"] {
+  padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  border: 1px solid #92a1ba;
+  border-radius: 20px;
+  color: #000000;
+  font-size: 1rem;
+  transition: border-color 0.2s, color 0.2s;
+  min-width: 500px;
+}
+
+.search-input-container input[type="text"]::placeholder {
+  color: #888888;
+}
+
+.search-input-container input[type="text"]:focus {
+  border-color: #0066ff;
+  outline: none;
+  color: #000000;
+}
+
+/* Form general */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-label {
+  margin-bottom: 8px;
+  color: #888888;
+  font-weight: 500;
+}
+
+/* Inputs, selects, textareas */
+.form-input,
+.form-select,
+.form-textarea,
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #92a1ba;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #888888;
+  font-size: 1rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus,
+input[type="number"]:focus {
+  border-color: #0066ff;
+  outline: none;
+  color: #333333;
+}
+
+.form-select {
+  max-height: 40px;
+}
+
+select.form-select option {
+  color: #333333;
+  background-color: #fff;
+}
+
+/* Special dives editor */
+.allowed-special-dives-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.allowed-special-dives-editor input,
+.allowed-special-dives-editor select {
+  width: 100%;
+  border: 1px solid #92a1ba;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  color: #888888;
+}
+
+.allowed-special-dives-editor input:focus,
+.allowed-special-dives-editor select:focus {
+  border-color: #0066ff;
+  outline: none;
+  color: #333333;
+}
+
+/* Hide unnecessary lines in form */
+form hr {
+  display: none;
+}
+
+/* Rules Component */
+.rules-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+/* Add Dives Form */
+.add-dives-form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+/* Select Competition */
+.select-competition {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+/* Notification Component */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  border-radius: 6px;
+  color: white;
+  z-index: 1000;
+  animation: slideIn 0.3s ease-out;
+}
+
+.notification.success {
+  background: #28a745;
+}
+
+.notification.error {
+  background: #dc3545;
+}
+
+.notification.info {
+  background: #17a2b8;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

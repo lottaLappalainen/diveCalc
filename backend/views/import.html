@@ -1,0 +1,31 @@
+<!--  will be removed later. this is implemented in main portal-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diving Competition - Bulk Import Tool</title>
+</head>
+
+<body>
+    <h1>Import dive Data</h1>
+    <form id="ImportForm" action="/api/import" method="POST" enctype="multipart/form-data">
+        <fieldset>
+            <legend>CSV Import</legend>
+
+            <div>
+                <label for="diversFile">Choose CSV File:</label>
+                <input type="file" id="diversFile" name="diversFile" accept=".csv" required>
+            </div>
+
+            <button type="submit">Import Divers</button>
+            <p id="importMessage"></p>
+        </fieldset>
+    </form>
+
+    <script type="module" src="/js/import.js"></script>
+</body>
+
+</html>
